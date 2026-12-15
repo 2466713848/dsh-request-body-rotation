@@ -1,0 +1,50 @@
+{
+  "name": "@local/dsh-request-body-rotation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rotate a DSH Session before its model request body reaches the 16 MiB upload limit.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2466713848/dsh-request-body-rotation.git"
+  },
+  "homepage": "https://github.com/2466713848/dsh-request-body-rotation#readme",
+  "bugs": {
+    "url": "https://github.com/2466713848/dsh-request-body-rotation/issues"
+  },
+  "scripts": {
+    "test": "node --test test/lib.test.mjs test/host-plugin.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  }
+}

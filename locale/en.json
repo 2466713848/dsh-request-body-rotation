@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Request-body session rotation",
+    "description": "Before a model request body would exceed the 16 MiB upload limit, stops the current turn, creates a continuation Session in the same workspace with a recent-history handoff and pending input, and opens it in the Web UI. The old Session stays available. A request triggers at 85% of the limit by default. Configure maxRequestBytes, triggerRatio, handoffBytes and excludeSessionIds in the Host row. Ordinary main Sessions only; the handoff is a locally truncated transcript excerpt, not an LLM-generated summary."
+  }
+}

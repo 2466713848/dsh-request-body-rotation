@@ -1,0 +1,8 @@
+- insert:
+    - id: request-body-rotation
+      name: '@local/dsh-request-body-rotation'
+      config:
+        maxRequestBytes: 16777216
+        triggerRatio: 0.85
+        handoffBytes: 65536
+        excludeSessionIds: []

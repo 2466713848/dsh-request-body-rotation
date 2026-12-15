@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "请求体上限会话轮转",
+    "description": "在模型请求正文即将超过 16 MiB 上传上限前，停止当前轮次，在同一工作区创建带最近对话摘要和待处理输入的续接会话，并让 Web 界面自动切过去。旧会话仍然保留。默认在请求体达到上限的 85% 时触发。可在 Host 配置中调整 maxRequestBytes、triggerRatio、handoffBytes 和 excludeSessionIds。仅处理普通主会话；交接摘要是本地截断的对话摘录，不是模型生成的总结。"
+  }
+}

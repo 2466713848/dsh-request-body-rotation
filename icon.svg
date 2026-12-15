@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="request-body-rotation-mark" x1="18" y1="8" x2="18" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF" />
+      <stop offset="1" stop-color="#4A65E8" />
+    </linearGradient>
+  </defs>
+  <path d="M26.66 19.22A8.75 8.75 0 1 1 23.39 11.1" stroke="url(#request-body-rotation-mark)" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M25.97 7.8L26.85 13.81L20.8 14.41Z" fill="url(#request-body-rotation-mark)" />
+  <path d="M14.1 16.05H21.95M14.1 20.05H19.35" stroke="url(#request-body-rotation-mark)" stroke-width="2" stroke-linecap="round" />
+</svg>
